@@ -62,3 +62,4 @@ Most days start in the Develop persona with a folder of RAW files. The user open
 Affinity Photo is a trademark of Serif Europe Ltd. Affinity Photo Ipad 2 6 is an independent listing and is not affiliated with or endorsed by Serif. Product names and versions belong to their respective owners.
 
 <!-- m:46a0e70718 -->
+
